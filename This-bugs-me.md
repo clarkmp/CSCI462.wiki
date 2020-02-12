@@ -20,4 +20,4 @@ There weren't any bug reports to triage due to most of the bugs already being ca
 
 **Reflections**
 
-I find the Sonic-Pi project to be great and their creator, Sam Aaron, seems to be very active with his responses to the majority of the issues. Their issues mostly lie within the GUI or something relating to Ruby. 
+I find the Sonic-Pi project to be great and very interesting to say the least. Their creator, Sam Aaron, seems to be very active with his responses to the majority of the issues and really cares for his project that he has started. Their issues mostly lie within the GUI or something relating to Ruby. 
