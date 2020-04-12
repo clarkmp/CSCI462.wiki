@@ -10,5 +10,9 @@ In the article, _From STUPID to SOLID Code!_, William Durand talks about writing
 
 **SOLID** stands for:
 * Single Responsibility Principle
+* Open/Closed Principle
+* Liskov Substitution Principle
+* Interface Segregation Principle
+* Dependency Inversion Principle
 
 
