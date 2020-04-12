@@ -15,4 +15,6 @@ In the article, _From STUPID to SOLID Code!_, William Durand talks about writing
 * Interface Segregation Principle
 * Dependency Inversion Principle
 
+SOLID was invented by Robert C. Martin and it is used as a guideline for making good, clean code. SOLID helps eliminate all the issues that occur when STUPID code is written. One of the key issues is tight coupling and if you can steer clear of just that alone, you will become a better coder.
+
 
