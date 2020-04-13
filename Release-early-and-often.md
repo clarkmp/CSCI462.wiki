@@ -5,4 +5,4 @@ This chapter touches on how to make sure that your software will be used a long 
 This chapter also discusses the importance of documentation and how much it can benefit you and others. It talks about common tools and processes, technical writing, and how it can help you get involved on a new project. Technical writing is considered a process where you start at the top of the list and work you're way down. One of the best ways to document your code is to do it when you're in a rhythm and everything is flowing. This way you can capture the stream of thought you had as you came up with the code. Documentation is a great way to make yourself valuable as a newcomer in a project.
 
 # TOS Chapter 9
-This chapter talks about a phrase that is very well known among open source projects and that phrase is "Release Early, Release Often". 
+This chapter talks about a phrase that is very well known among open source projects and that phrase is "Release Early, Release Often". The phrase can also be applied elsewhere, not just software. This term can be interpreted as a ideology to adapt, adjust, and improve wherever in life. 
