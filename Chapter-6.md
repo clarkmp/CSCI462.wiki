@@ -1,0 +1,5 @@
+This chapter touches on the database side of CO-FOSS development. It demonstrates how central of a role database development plays in open source projects. It gives an introduction to the readers to database principles such as SQL, queries, tables, normalization, tuples, and unique keys. They also discuss techniques on managing databases within a CO-FOSS project.
+
+Now data is very crucial when it comes to the internet and how it can be utilized for our own software. Projects use databases to control and manage their data on a wider scale. With databases, they can create, read, update and delete data. SQL (Structured Query Language) is one of the most common domain-specific languages that is used to communicate with a database management system. Users can enter in commands to create tables, modify tuples, and request queries. Databases are a huge detail in CO-FOSS development.
+
+Overall, this chapter was very informative even though I've already taken a course on database management and was already familiar with most of everything discussed in the chapter.
