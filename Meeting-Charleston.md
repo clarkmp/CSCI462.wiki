@@ -1,0 +1,1 @@
+Unfortunately, I was unable to attend a meeting due to the COVID-19 outbreak. I was planning on either going to Charleston Indie Game Developers or SalesForce User Group. I would've liked to go to either of these meetings because I've been a fan of video games ever since I was a little kid and I am currently employed at a company that specializes in SalesForce on-boarding. 
